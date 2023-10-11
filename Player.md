@@ -1,3 +1,3 @@
 # Player
 
-[Przechodzenie dungeonu](Player%203d91f751ab6c486085e20fe614892928/Przechodzenie%20dungeonu%209b65a9a2f81e4b878823cc67d00019cc.md)
+[Przechodzenie dungeonu]
