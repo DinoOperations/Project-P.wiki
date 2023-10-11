@@ -1,5 +1,0 @@
-# Cards
-
-[Dungeon Master]
-
-[Player]()
