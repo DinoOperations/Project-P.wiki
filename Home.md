@@ -2,12 +2,12 @@
 
 [Dictionary](Dictionary)
 
-[Themes]()
+[Themes](Main/Themes.md)
 
-[Cards]()
+[Cards](Main/Cards.md)
 
-[Dungeon Master]()
+[Dungeon Master](Main/Dungeon%20Master.md)
 
-[Player]()
+[Player](Main/Player.md)
 
-[Boss]()
+[Boss](Main/Player.md)
