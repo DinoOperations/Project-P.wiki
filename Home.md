@@ -1,13 +1,13 @@
 # GDD - Madness of Realms
 
-[Dictionary](Dictionary)
+[Dictionary](Main/Dictionary)
 
-[Themes](Main/Themes.md)
+[Themes](Main/Themes)
 
-[Cards](Main/Cards.md)
+[Cards](Main/Cards)
 
-[Dungeon Master](Main/Dungeon%20Master.md)
+[Dungeon Master](Main/Dungeon%20Master)
 
-[Player](Main/Player.md)
+[Player](Main/Player)
 
-[Boss](Main/Player.md)
+[Boss](Main/Player)
