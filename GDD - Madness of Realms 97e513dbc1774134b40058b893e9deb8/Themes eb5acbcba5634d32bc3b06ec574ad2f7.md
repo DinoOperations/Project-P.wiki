@@ -1,3 +1,7 @@
+# Themes
+
+# Temat
+
 Graficzny temat przewodni gry. Inaczej skórka na grę. 
 
 Przedstawiona w grze za pomocą tali kart ([Cards](Cards%2049cd8028642e45f9bdf0dd2ba5491c21.md)). 
