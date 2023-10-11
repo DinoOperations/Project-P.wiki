@@ -13,3 +13,6 @@ ATAK, DEF, ITP - NA POSTAWIE STATYSTYK GRACZY
 Karty mają cele, za spełnienie celów DM uzyksuje nagrode w postawci buffów do bossa
 
 Rdzeń (Dungeon Core) - każdy boss zawiera rdzeń po zniszczeniu bossa uzyskujemy go jest to waluta do odblokowywania kart.
+
+
+
