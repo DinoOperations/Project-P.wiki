@@ -19,20 +19,6 @@ DM posiada do dyspozycji talie kart z której tworzy swój deck do rozgrywki. Do
 
 # CARDS
 
-Dungeon master posiada do dyspozycji:
-
-[Monster]()
-
-[Floor]()
-
-[Upgrade]()
-
-[Holdback]()
-
-[Boss]()
-
-[Unique]()
-
 # Monster
 
 Monster card - jest to base card zawiera zestaw potwora oraz poczmieszczenia w którym znajduje się potwór.
