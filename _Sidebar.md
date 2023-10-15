@@ -3,10 +3,10 @@
 [Dictionary](Dictionary)
 
 
-[Player](Player) \
+[Player](Player) 
 
 [Themes](Themes) \
 [Dungeon Master](Dungeon-Master) \
 [Cards](Cards) \
 [Affinity](Affinity) \
-[Boss](Boss) \
+[Boss](Boss) 
