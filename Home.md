@@ -6,6 +6,8 @@
 
 [Cards](Cards)
 
+[Affinity](Affinity)
+
 [Dungeon Master](Dungeon%20Master)
 
 [Player](Player)
