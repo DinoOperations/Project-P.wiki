@@ -2,12 +2,11 @@
 
 [Dictionary](Dictionary)
 
-[Themes](Themes)
-
-[Cards](Cards)
-
-[Dungeon Master](Dungeon-Master)
 
 [Player](Player)
 
+[Themes](Themes)
+[Dungeon Master](Dungeon-Master)
+[Cards](Cards)
+[Affinity](Affinity)
 [Boss](Boss)
