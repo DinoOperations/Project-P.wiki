@@ -8,7 +8,7 @@ Fire, Water, Wind, Ground
 Unique type: \
 Dark, Light
 
-Advandec type
+Advandec type \
 Water + Wind -> Ice, \
 Water + Ground -> Nature, \
 Fire + Ground -> Magma, \
